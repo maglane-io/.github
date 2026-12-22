@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Self-hosted proxy management for you and your team</h3>
+<h3 align="center">Self-hosted proxy scraper, checker and rotator for you and your team</h3>
 
 <p align="center">
   <a href="https://maglane.io"><strong>Website</strong></a> •
